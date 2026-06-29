@@ -1,4 +1,4 @@
-# 
+# Avançado 30+ AI Projects at UQAC temas. Com IA em nuvem e treinamento de modelos — otimizado para máximo desempenho.
 
 
 
